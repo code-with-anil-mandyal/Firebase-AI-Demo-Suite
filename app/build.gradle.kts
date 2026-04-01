@@ -101,6 +101,10 @@ dependencies {
     //text recognition
     implementation("com.google.mlkit:text-recognition:16.0.0")
 
+    //permission
     implementation("com.google.accompanist:accompanist-permissions:0.34.0")
+
+    //mlkit document scanner
+    implementation("com.google.android.gms:play-services-mlkit-document-scanner:16.0.0-beta1")
 
 }
